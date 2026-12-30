@@ -1,0 +1,8 @@
+{
+  "name": "stolen-vault-copy",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": { "designs": "node src/designs.mjs", "sdk": "node src/bitwarden-sdk.mjs", "rate": "node src/guess-rate.mjs" },
+  "dependencies": { "@bitwarden/sdk-internal": "0.2.0-main.1389" }
+}
