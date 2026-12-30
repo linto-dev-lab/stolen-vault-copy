@@ -1,0 +1,48 @@
+{
+  "node": "v26.15.1",
+  "iterations": 600000,
+  "items": 300,
+  "rows": [
+    {
+      "design": "key on the server",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": true,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": true,
+      "stolenKeyReadsItemsAddedLater": true
+    },
+    {
+      "design": "passphrase key encrypts items",
+      "itemsRewrittenByChange": 300,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false
+    },
+    {
+      "design": "wrapped key",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": true
+    },
+    {
+      "design": "wrapped key, also replaced",
+      "itemsRewrittenByChange": 300,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false
+    },
+    {
+      "design": "wrapped key + device secret",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": false,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false,
+      "stolenCopyOpensWithOldPassphraseAndDevice": true
+    }
+  ]
+}

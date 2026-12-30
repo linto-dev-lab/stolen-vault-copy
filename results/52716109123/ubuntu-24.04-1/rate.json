@@ -1,0 +1,42 @@
+{
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": 4,
+  "arch": "x64",
+  "node": "v26.15.1",
+  "seed": 1,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.808033290031995
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 17.256164510533335
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.897638841609233
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 77.44196539125261
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1539.3605288048884
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1547.5748903170888
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 18.727748652370185
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 77.8910715174329
+    }
+  ]
+}

@@ -22,6 +22,12 @@ All data is generated inside the scripts. The passphrases in the source are made
 - It does not test a server that lies to clients, malware on the device, sharing, or account recovery.
 - The real-library check exercises the wrap and unwrap functions, not a running Bitwarden server.
 
+## Results (run 52716109123, 10 machines)
+
+- Questions 1 and 2: all 10 machines gave the same answers. After an ordinary change (wrapped key), 0 of 300 items were rewritten and the stolen copy still opened with the old passphrase. This was also true with Bitwarden's own library.
+- Question 3: 600,000 iterations took 118 to 120 times as long per guess as 5,000. The criterion is met on every machine.
+- Argon2id against PBKDF2 with 600,000 iterations: the criterion is **not** met on every machine, so nothing is claimed.
+
 ## Run it
 
 ```console

@@ -1,0 +1,7 @@
+{
+  "library": "@bitwarden/sdk-internal@0.2.0-main.1389",
+  "currentServerOldPassphrase": null,
+  "currentServerNewPassphrase": "site-secret-7",
+  "stolenCopyOldPassphrase": "site-secret-7",
+  "stolenCopyNewPassphrase": null
+}

@@ -1,0 +1,42 @@
+{
+  "cpu": "unknown",
+  "cores": 4,
+  "arch": "arm64",
+  "node": "v26.15.1",
+  "seed": 4,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1486.8018460916371
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1490.409223397029
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.52191657304157
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 20.625547863204254
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 74.98631513496277
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.61243219084317
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 75.6428272371274
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 18.909726324873727
+    }
+  ]
+}

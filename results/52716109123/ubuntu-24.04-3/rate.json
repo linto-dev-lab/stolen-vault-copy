@@ -1,0 +1,42 @@
+{
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": 4,
+  "arch": "x64",
+  "node": "v26.15.1",
+  "seed": 3,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 62.94681745090754
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 63.462780718563735
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1264.5755053153516
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 10.579660051986089
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1266.1981443119273
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 11.985166191517967
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 10.658485919887463
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 11.997571315641808
+    }
+  ]
+}

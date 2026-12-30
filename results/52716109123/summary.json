@@ -1,0 +1,197 @@
+{
+  "machines": 10,
+  "designsAgree": true,
+  "sdkAgree": true,
+  "designs": [
+    {
+      "design": "key on the server",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": true,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": true,
+      "stolenKeyReadsItemsAddedLater": true
+    },
+    {
+      "design": "passphrase key encrypts items",
+      "itemsRewrittenByChange": 300,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false
+    },
+    {
+      "design": "wrapped key",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": true
+    },
+    {
+      "design": "wrapped key, also replaced",
+      "itemsRewrittenByChange": 300,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": true,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false
+    },
+    {
+      "design": "wrapped key + device secret",
+      "itemsRewrittenByChange": 0,
+      "copyOpensWithWrongPassphrase": false,
+      "stolenCopyOpensWithOldPassphrase": false,
+      "currentServerOpensWithOldPassphrase": false,
+      "stolenKeyReadsItemsAddedLater": false,
+      "stolenCopyOpensWithOldPassphraseAndDevice": true
+    }
+  ],
+  "sdk": {
+    "library": "@bitwarden/sdk-internal@0.2.0-main.1389",
+    "currentServerOldPassphrase": null,
+    "currentServerNewPassphrase": "site-secret-7",
+    "stolenCopyOldPassphrase": "site-secret-7",
+    "stolenCopyNewPassphrase": null
+  },
+  "rates": [
+    {
+      "host": "ubuntu-24.04-1",
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 17.99,
+        "pbkdf2-100100": 77.67,
+        "pbkdf2-5000": 1543.47,
+        "pbkdf2-600000": 12.85
+      },
+      "slower600kVs5k": 120.1,
+      "slower600kVs100k": 6.04,
+      "argonVs600k": 1.4,
+      "largestRepeatGapPercent": 8.53
+    },
+    {
+      "host": "ubuntu-24.04-2",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 12.49,
+        "pbkdf2-100100": 71.58,
+        "pbkdf2-5000": 1370.8,
+        "pbkdf2-600000": 11.45
+      },
+      "slower600kVs5k": 119.7,
+      "slower600kVs100k": 6.25,
+      "argonVs600k": 1.09,
+      "largestRepeatGapPercent": 13.78
+    },
+    {
+      "host": "ubuntu-24.04-3",
+      "cpu": "AMD EPYC 7763 64-Core Processor",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 11.99,
+        "pbkdf2-100100": 63.2,
+        "pbkdf2-5000": 1265.39,
+        "pbkdf2-600000": 10.62
+      },
+      "slower600kVs5k": 119.2,
+      "slower600kVs100k": 5.95,
+      "argonVs600k": 1.13,
+      "largestRepeatGapPercent": 0.82
+    },
+    {
+      "host": "ubuntu-24.04-4",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 14.2,
+        "pbkdf2-100100": 76.62,
+        "pbkdf2-5000": 1514.97,
+        "pbkdf2-600000": 12.75
+      },
+      "slower600kVs5k": 118.9,
+      "slower600kVs100k": 6.01,
+      "argonVs600k": 1.11,
+      "largestRepeatGapPercent": 1.29
+    },
+    {
+      "host": "ubuntu-24.04-5",
+      "cpu": "Intel(R) Xeon(R) 6973P-C",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 17.26,
+        "pbkdf2-100100": 71.18,
+        "pbkdf2-5000": 1425.97,
+        "pbkdf2-600000": 11.99
+      },
+      "slower600kVs5k": 119,
+      "slower600kVs100k": 5.94,
+      "argonVs600k": 1.44,
+      "largestRepeatGapPercent": 0.46
+    },
+    {
+      "host": "ubuntu-24.04-arm-1",
+      "cpu": "unknown",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 19.11,
+        "pbkdf2-100100": 75.09,
+        "pbkdf2-5000": 1491.25,
+        "pbkdf2-600000": 12.56
+      },
+      "slower600kVs5k": 118.8,
+      "slower600kVs100k": 5.98,
+      "argonVs600k": 1.52,
+      "largestRepeatGapPercent": 13.04
+    },
+    {
+      "host": "ubuntu-24.04-arm-2",
+      "cpu": "unknown",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 21.96,
+        "pbkdf2-100100": 75.04,
+        "pbkdf2-5000": 1485.67,
+        "pbkdf2-600000": 12.49
+      },
+      "slower600kVs5k": 118.9,
+      "slower600kVs100k": 6.01,
+      "argonVs600k": 1.76,
+      "largestRepeatGapPercent": 22.12
+    },
+    {
+      "host": "ubuntu-24.04-arm-3",
+      "cpu": "unknown",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 23.08,
+        "pbkdf2-100100": 75.43,
+        "pbkdf2-5000": 1490.13,
+        "pbkdf2-600000": 12.59
+      },
+      "slower600kVs5k": 118.4,
+      "slower600kVs100k": 5.99,
+      "argonVs600k": 1.83,
+      "largestRepeatGapPercent": 1.81
+    },
+    {
+      "host": "ubuntu-24.04-arm-4",
+      "cpu": "unknown",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 19.77,
+        "pbkdf2-100100": 75.31,
+        "pbkdf2-5000": 1488.61,
+        "pbkdf2-600000": 12.57
+      },
+      "slower600kVs5k": 118.5,
+      "slower600kVs100k": 5.99,
+      "argonVs600k": 1.57,
+      "largestRepeatGapPercent": 9.07
+    },
+    {
+      "host": "ubuntu-24.04-arm-5",
+      "cpu": "unknown",
+      "perSecond": {
+        "argon2id-32MiB-6-4": 23.04,
+        "pbkdf2-100100": 75.43,
+        "pbkdf2-5000": 1494,
+        "pbkdf2-600000": 12.5
+      },
+      "slower600kVs5k": 119.5,
+      "slower600kVs100k": 6.04,
+      "argonVs600k": 1.84,
+      "largestRepeatGapPercent": 2.98
+    }
+  ]
+}
