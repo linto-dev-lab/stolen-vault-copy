@@ -1,0 +1,42 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": 4,
+  "arch": "x64",
+  "node": "v26.15.1",
+  "seed": 5,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 59.29480098244863
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 61.422542110274065
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 14.125559126045067
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 14.06622974226584
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 10.280911051840771
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1226.1652412495737
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1228.6969197152157
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 10.305633268249041
+    }
+  ]
+}

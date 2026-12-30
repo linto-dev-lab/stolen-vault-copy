@@ -1,0 +1,42 @@
+{
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": 4,
+  "arch": "x64",
+  "node": "v26.15.1",
+  "seed": 3,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 96.80955979359989
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 97.00642314669602
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1931.2655983768786
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 16.339988057990695
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1949.7745359324276
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 20.766579723509764
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 16.36156509767065
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 20.843674453016956
+    }
+  ]
+}

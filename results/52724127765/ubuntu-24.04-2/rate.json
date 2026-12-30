@@ -1,0 +1,42 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": 4,
+  "arch": "x64",
+  "node": "v26.15.1",
+  "seed": 2,
+  "secondsPerRun": 6,
+  "runs": [
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1512.8530638940272
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 12.137049413890162
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.786449433942044
+    },
+    {
+      "name": "pbkdf2-5000",
+      "perSecond": 1520.721797767251
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 76.90916084684946
+    },
+    {
+      "name": "pbkdf2-100100",
+      "perSecond": 76.67292241096052
+    },
+    {
+      "name": "argon2id-32MiB-6-4",
+      "perSecond": 14.14409155088005
+    },
+    {
+      "name": "pbkdf2-600000",
+      "perSecond": 12.81512946115646
+    }
+  ]
+}
