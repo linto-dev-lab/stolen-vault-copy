@@ -37,17 +37,19 @@ const designs = {
 };
 
 const reads = (key, box) => (key ? open(key, box) !== null : false);
+// true only if every one of the COUNT items opens; false only if none does; otherwise the count.
+const readsAll = (key, boxes) => { const n = boxes.filter((b) => reads(key, b)).length; return n === boxes.length ? true : n === 0 ? false : n; };
 const rows = Object.entries(designs).map(([name, make]) => {
   const d = make();
   const thief = d.unlock(d.before, OLD); // the thief has the copy and has guessed the OLD passphrase
   return {
     design: name,
     itemsRewrittenByChange: changed(d.before, d.after),
-    copyOpensWithWrongPassphrase: reads(d.unlock(d.before, "not-the-passphrase"), d.before.items[7]),
-    stolenCopyOpensWithOldPassphrase: reads(thief, d.before.items[7]),
-    currentServerOpensWithOldPassphrase: reads(d.unlock(d.after, OLD), d.after.items[7]),
+    copyOpensWithWrongPassphrase: readsAll(d.unlock(d.before, "not-the-passphrase"), d.before.items),
+    stolenCopyOpensWithOldPassphrase: readsAll(thief, d.before.items),
+    currentServerOpensWithOldPassphrase: readsAll(d.unlock(d.after, OLD), d.after.items),
     stolenKeyReadsItemsAddedLater: reads(thief, seal(d.later, Buffer.from("added later"))),
-    ...(d.needsDevice ? { stolenCopyOpensWithOldPassphraseAndDevice: reads(d.unlock(d.before, OLD, device), d.before.items[7]) } : {}),
+    ...(d.needsDevice ? { stolenCopyOpensWithOldPassphraseAndDevice: readsAll(d.unlock(d.before, OLD, device), d.before.items) } : {}),
   };
 });
 console.log(JSON.stringify({ node: process.version, iterations: ITERATIONS, items: COUNT, rows }, null, 2));
